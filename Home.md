@@ -1,6 +1,6 @@
-| Task           | Time required | Assigned to   | Current Status | Finished | 
-|----------------|---------------|---------------|----------------|-----------|
-| Calendar Cache | > 5 hours  | @georgehrke | in progress | <ul><li>- [x] </li></ul>
-| Object Cache   | > 5 hours  | @georgehrke | in progress | <ul><li>- [x] </li></ul>
-| Object Cache   | > 5 hours  | @georgehrke | in progress | <ul><li>- [x] </li></ul>
-| Object Cache   | > 5 hours  | @georgehrke | in progress | <ul><li>- [x] </li></ul>
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+| <ul><li>item1</li><li>item2</li></ul>| See the list | from the first column|
